@@ -28,7 +28,7 @@
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.HiitMeUp"
+        android:theme="@style/Theme.HiitMeDaddy"
         tools:targetApi="36">
 
         <uses-library
@@ -45,7 +45,7 @@
             android:exported="true"
             android:launchMode="singleTask"
             android:taskAffinity=""
-            android:theme="@style/Theme.HiitMeUp">
+            android:theme="@style/Theme.HiitMeDaddy">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -58,7 +58,7 @@
                 <data
                     android:host="workout"
                     android:path="/follow"
-                    android:scheme="hiitmeup" />
+                    android:scheme="hiitmedaddy" />
             </intent-filter>
         </activity>
 

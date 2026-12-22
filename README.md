@@ -1,10 +1,10 @@
-# Hiit Me Up
+# Hiit Me Daddy
 
 HIIT interval timer for Android phones with a Wear OS companion (built for Galaxy Watch4/5).
 Bells play through the phone's headphones; the watch records heart rate, steps and step-based
 distance; every workout is saved with a heart-rate chart over its intervals.
 
-The plan is in [PROJECT_SETUP.md](PROJECT_SETUP.md); the screens follow `Hiit Me Up app mockups.html`.
+The plan is in [PROJECT_SETUP.md](PROJECT_SETUP.md); the screens follow `Hiit Me Daddy app mockups.html`.
 
 ## Modules
 
@@ -17,7 +17,7 @@ The plan is in [PROJECT_SETUP.md](PROJECT_SETUP.md); the screens follow `Hiit Me
 | `app` | Phone app: Compose + Material 3, Hilt, foreground service with audio cues, Data Layer listener. |
 | `wear` | Watch app: Compose for Wear OS (Material 3), Health Services exercise session, Ongoing Activity, haptics. |
 
-Both apps use `applicationId = com.hiitmeup.app` (required for the Wearable Data Layer).
+Both apps use `applicationId = com.hiitmedaddy.app` (required for the Wearable Data Layer).
 
 ## How the two devices work together
 

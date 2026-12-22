@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.hiitmeup.data"
+    namespace = "com.hiitmedaddy.data"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1

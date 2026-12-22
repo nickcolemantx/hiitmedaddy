@@ -1,7 +1,7 @@
-# Hiit Me Up — Project Setup
+# Hiit Me Daddy — Project Setup
 
-> App name: **Hiit Me Up**
-> Package / applicationId: `com.hiitmeup.app` (shared by phone and watch apps)
+> App name: **Hiit Me Daddy**
+> Package / applicationId: `com.hiitmedaddy.app` (shared by phone and watch apps)
 > Platforms: Android phone app + Wear OS watch app
 > Status: **Final v1 plan** — all questions answered
 >
@@ -357,7 +357,7 @@ A clear permissions onboarding screen on both devices explains why each is neede
 - ✅ **Watch model:** Galaxy Watch4 / Watch5.
 - ✅ **Skip last rest:** yes, final work block goes straight into cool-down.
 - ✅ **Health Connect:** v2, not v1.
-- ✅ **App name:** Hiit Me Up.
+- ✅ **App name:** Hiit Me Daddy.
 - ✅ **Look:** dark theme with bright accents — black background, **orange = work**, **blue = rest**, plus a neutral colour for prep and a soft green for cool-down. Same colours on phone, watch and history charts.
 
 - ✅ **Interval builder:** simple builder (section 2.1.1) + custom intervals screen (section 2.1.2), based on your two reference screenshots.

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Hiit Me Up</string>
+    <string name="app_name">Hiit Me Daddy</string>
     <string name="notification_channel_workout">Workout in progress</string>
     <string name="notification_channel_workout_desc">Timer and controls while a workout is running</string>
     <string name="notification_channel_watch">Watch workouts</string>

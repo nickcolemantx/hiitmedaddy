@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.hiitmeup.app"
+    namespace = "com.hiitmedaddy.app"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -16,7 +16,7 @@ android {
 
     defaultConfig {
         // Shared with the wear module: required for the Wearable Data Layer to pair the two apps.
-        applicationId = "com.hiitmeup.app"
+        applicationId = "com.hiitmedaddy.app"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

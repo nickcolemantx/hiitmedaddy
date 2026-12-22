@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.hiitmeup.wear"
+    namespace = "com.hiitmedaddy.wear"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -16,7 +16,7 @@ android {
 
     defaultConfig {
         // Same applicationId as the phone app: required for the Wearable Data Layer.
-        applicationId = "com.hiitmeup.app"
+        applicationId = "com.hiitmedaddy.app"
         // Wear OS 4 (API 33) or later for current Health Services features.
         minSdk = 33
         targetSdk = 36
