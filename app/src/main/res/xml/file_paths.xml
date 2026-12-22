@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Camera captures for interval images, resized into files/images afterwards. -->
+    <cache-path name="camera" path="camera/" />
+</paths>
